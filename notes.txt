@@ -1,0 +1,16 @@
+My Design Doc
+
+Problem A: Get Names and Numbers from Whatsapp
+Problem B: Create the Contacts in Google Contacts
+
+-A
+1. Get Whatsapp Group Name from User
+2. Go to web.whatsapp.com with user, if not logged in -- login, else open group details
+3. Store all the names and numbers of the participants in a data structure
+4. Output to a CSV
+
+can use a hashmap number:name, then can do putIfAbsent -- duplication handled
+can use a contact class with String name, number
+can catch NoSuchElementException in Selenium to see if user not logged in
+
+-B
